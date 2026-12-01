@@ -1,0 +1,7 @@
+{
+  "presupuestos": {
+    "portada": { "html": 36, "css": 36, "js": 8 },
+    "indice": { "html": 34, "css": 36, "js": 8 },
+    "ficha": { "html": 42, "css": 36, "js": 8 }
+  }
+}

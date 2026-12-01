@@ -12,7 +12,9 @@
     "preview": "astro preview",
     "check": "astro check",
     "deploy:cloudflare": "npm run build && npx --yes wrangler@4.166.0 pages deploy ./dist --project-name barberiamx --branch main",
-    "test": "node --test tests/*.test.mjs"
+    "test": "node --test tests/*.test.mjs",
+    "check:codigo": "node scripts/check-codigo.mjs",
+    "postbuild": "node scripts/check-codigo.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",

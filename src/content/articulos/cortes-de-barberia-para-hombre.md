@@ -50,7 +50,7 @@ draft: false
                 <span class="article-stat">10 min lectura</span>
               </div>
             </div>
-            <img src="/img/fotos/barberia-1493256338651-1400.webp" alt="Cortes de barbería para hombre" loading="eager" width="1400" height="1050">
+            <img src="/img/fotos/barberia-1493256338651-1400.webp" alt="Cortes de barbería para hombre" loading="eager" fetchpriority="high" width="1400" height="1050">
           </header>
           <article class="article-content">
             <div class="article-body ed-prose">

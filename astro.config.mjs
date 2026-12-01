@@ -7,5 +7,6 @@ export default defineConfig({
   output: 'static',
   build: { format: 'directory' },
   integrations: [sitemap({ filter: (page) => !page.endsWith('/buscar/') })],
-  vite: { plugins: [tailwindcss()] },
+  // COD-05: los .js salen a /_astro/ (nada ejecutable incrustado; CSP con script-src 'self').
+  vite: { plugins: [tailwindcss()], build: { assetsInlineLimit: (file) => (file.endsWith('.js') ? false : undefined) } },
 });

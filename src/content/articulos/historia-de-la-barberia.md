@@ -50,7 +50,7 @@ draft: false
                 <span class="article-stat">9 min lectura</span>
               </div>
             </div>
-            <img src="/img/fotos/barberia-1517832606299-1400.webp" alt="Historia de la barbería y el caramelo de barbería" loading="eager" width="1400" height="1050">
+            <img src="/img/fotos/barberia-1517832606299-1400.webp" alt="Historia de la barbería y el caramelo de barbería" loading="eager" fetchpriority="high" width="1400" height="1050">
           </header>
           <article class="article-content">
             <div class="article-body ed-prose">
