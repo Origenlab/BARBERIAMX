@@ -47,22 +47,22 @@ draft: false
                 <caption>Fichas publicadas por alcaldía en CDMX</caption>
                 <thead><tr><th scope="col">Alcaldía</th><th scope="col">Fichas</th><th scope="col">Consulta</th></tr></thead>
                 <tbody>
-                  <tr><th scope="row">Álvaro Obregón</th><td>9</td><td><a href="/ciudad-de-mexico/?alcaldia=alvaro-obregon">Ver fichas</a></td></tr>
-                  <tr><th scope="row">Azcapotzalco</th><td>6</td><td><a href="/ciudad-de-mexico/?alcaldia=azcapotzalco">Ver fichas</a></td></tr>
-                  <tr><th scope="row">Benito Juárez</th><td>14</td><td><a href="/ciudad-de-mexico/?alcaldia=benito-juarez">Ver fichas</a></td></tr>
-                  <tr><th scope="row">Coyoacán</th><td>10</td><td><a href="/ciudad-de-mexico/?alcaldia=coyoacan">Ver fichas</a></td></tr>
-                  <tr><th scope="row">Cuajimalpa de Morelos</th><td>4</td><td><a href="/ciudad-de-mexico/?alcaldia=cuajimalpa-de-morelos">Ver fichas</a></td></tr>
-                  <tr><th scope="row">Cuauhtémoc</th><td>18</td><td><a href="/ciudad-de-mexico/?alcaldia=cuauhtemoc">Ver fichas</a></td></tr>
-                  <tr><th scope="row">Gustavo A. Madero</th><td>9</td><td><a href="/ciudad-de-mexico/?alcaldia=gustavo-a-madero">Ver fichas</a></td></tr>
-                  <tr><th scope="row">Iztacalco</th><td>4</td><td><a href="/ciudad-de-mexico/?alcaldia=iztacalco">Ver fichas</a></td></tr>
-                  <tr><th scope="row">Iztapalapa</th><td>9</td><td><a href="/ciudad-de-mexico/?alcaldia=iztapalapa">Ver fichas</a></td></tr>
-                  <tr><th scope="row">La Magdalena Contreras</th><td>3</td><td><a href="/ciudad-de-mexico/?alcaldia=la-magdalena-contreras">Ver fichas</a></td></tr>
-                  <tr><th scope="row">Miguel Hidalgo</th><td>12</td><td><a href="/ciudad-de-mexico/?alcaldia=miguel-hidalgo">Ver fichas</a></td></tr>
-                  <tr><th scope="row">Milpa Alta</th><td>3</td><td><a href="/ciudad-de-mexico/?alcaldia=milpa-alta">Ver fichas</a></td></tr>
-                  <tr><th scope="row">Tláhuac</th><td>3</td><td><a href="/ciudad-de-mexico/?alcaldia=tlahuac">Ver fichas</a></td></tr>
-                  <tr><th scope="row">Tlalpan</th><td>7</td><td><a href="/ciudad-de-mexico/?alcaldia=tlalpan">Ver fichas</a></td></tr>
-                  <tr><th scope="row">Venustiano Carranza</th><td>5</td><td><a href="/ciudad-de-mexico/?alcaldia=venustiano-carranza">Ver fichas</a></td></tr>
-                  <tr><th scope="row">Xochimilco</th><td>4</td><td><a href="/ciudad-de-mexico/?alcaldia=xochimilco">Ver fichas</a></td></tr>
+                  <tr><th scope="row">Álvaro Obregón</th><td>9</td><td><a href="/ciudad-de-mexico/?alcaldia=alvaro-obregon">Barberías en Álvaro Obregón</a></td></tr>
+                  <tr><th scope="row">Azcapotzalco</th><td>6</td><td><a href="/ciudad-de-mexico/?alcaldia=azcapotzalco">Barberías en Azcapotzalco</a></td></tr>
+                  <tr><th scope="row">Benito Juárez</th><td>14</td><td><a href="/ciudad-de-mexico/?alcaldia=benito-juarez">Barberías en Benito Juárez</a></td></tr>
+                  <tr><th scope="row">Coyoacán</th><td>10</td><td><a href="/ciudad-de-mexico/?alcaldia=coyoacan">Barberías en Coyoacán</a></td></tr>
+                  <tr><th scope="row">Cuajimalpa de Morelos</th><td>4</td><td><a href="/ciudad-de-mexico/?alcaldia=cuajimalpa-de-morelos">Barberías en Cuajimalpa de Morelos</a></td></tr>
+                  <tr><th scope="row">Cuauhtémoc</th><td>18</td><td><a href="/ciudad-de-mexico/?alcaldia=cuauhtemoc">Barberías en Cuauhtémoc</a></td></tr>
+                  <tr><th scope="row">Gustavo A. Madero</th><td>9</td><td><a href="/ciudad-de-mexico/?alcaldia=gustavo-a-madero">Barberías en Gustavo A. Madero</a></td></tr>
+                  <tr><th scope="row">Iztacalco</th><td>4</td><td><a href="/ciudad-de-mexico/?alcaldia=iztacalco">Barberías en Iztacalco</a></td></tr>
+                  <tr><th scope="row">Iztapalapa</th><td>9</td><td><a href="/ciudad-de-mexico/?alcaldia=iztapalapa">Barberías en Iztapalapa</a></td></tr>
+                  <tr><th scope="row">La Magdalena Contreras</th><td>3</td><td><a href="/ciudad-de-mexico/?alcaldia=la-magdalena-contreras">Barberías en La Magdalena Contreras</a></td></tr>
+                  <tr><th scope="row">Miguel Hidalgo</th><td>12</td><td><a href="/ciudad-de-mexico/?alcaldia=miguel-hidalgo">Barberías en Miguel Hidalgo</a></td></tr>
+                  <tr><th scope="row">Milpa Alta</th><td>3</td><td><a href="/ciudad-de-mexico/?alcaldia=milpa-alta">Barberías en Milpa Alta</a></td></tr>
+                  <tr><th scope="row">Tláhuac</th><td>3</td><td><a href="/ciudad-de-mexico/?alcaldia=tlahuac">Barberías en Tláhuac</a></td></tr>
+                  <tr><th scope="row">Tlalpan</th><td>7</td><td><a href="/ciudad-de-mexico/?alcaldia=tlalpan">Barberías en Tlalpan</a></td></tr>
+                  <tr><th scope="row">Venustiano Carranza</th><td>5</td><td><a href="/ciudad-de-mexico/?alcaldia=venustiano-carranza">Barberías en Venustiano Carranza</a></td></tr>
+                  <tr><th scope="row">Xochimilco</th><td>4</td><td><a href="/ciudad-de-mexico/?alcaldia=xochimilco">Barberías en Xochimilco</a></td></tr>
                 </tbody>
               </table>
             </div>
@@ -84,7 +84,7 @@ draft: false
             <div class="cta-box">
               <h3 class="cta-title">Consulta las 120 fichas</h3>
               <p class="cta-text">Filtra por alcaldía, colonia, nombre o servicio.</p>
-              <div class="cta-buttons"><a href="/ciudad-de-mexico/" class="cta-btn cta-btn-primary">Abrir directorio CDMX</a></div>
+              <div class="cta-buttons"><a href="/ciudad-de-mexico/" class="cta-btn cta-btn-primary">Directorio de barberías en CDMX</a></div>
             </div>
           </div>
         </article>
@@ -94,7 +94,7 @@ draft: false
           <div class="sidebar-cta-badge">Directorio Barberia.mx</div>
           <h2 class="sidebar-cta-main-title">120 fichas, 16 alcaldías</h2>
           <p class="sidebar-cta-main-text">Datos revisados y organizados para comparar sin rankings.</p>
-          <a href="/ciudad-de-mexico/" class="sidebar-cta-main-btn">Explorar directorio</a>
+          <a href="/ciudad-de-mexico/" class="sidebar-cta-main-btn">Directorio de barberías en CDMX</a>
         </div>
       </aside>
     </div>

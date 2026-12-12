@@ -115,7 +115,7 @@ const status = {
           <p class="cdmx-eyebrow">Misma alcaldía</p>
           <h2 id="fichas-cercanas">Otras fichas para comparar</h2>
         </div>
-        <a href={`/ciudad-de-mexico/?alcaldia=${barbershop.boroughSlug}`}>Ver {barbershop.borough} →</a>
+        <a href={`/ciudad-de-mexico/?alcaldia=${barbershop.boroughSlug}`}>{barbershop.borough} →</a>
       </div>
       <div class="cdmx-related__grid">
         {related.map((item) => <BarbershopCard barbershop={item} related />)}

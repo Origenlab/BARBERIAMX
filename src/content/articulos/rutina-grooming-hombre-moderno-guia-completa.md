@@ -327,10 +327,10 @@ draft: false
                 <circle cx="11" cy="11" r="8"/>
                 <path d="M21 21l-4.35-4.35"/>
               </svg>
-              Explorar directorio
+              Directorio de barberías en CDMX
             </a>
             <a href="/blog/" class="cta-btn cta-btn-secondary">
-              Ver más consejos
+              Blog de Barberia.mx
             </a>
           </div>
         </div>
@@ -483,7 +483,7 @@ draft: false
               <circle cx="11" cy="11" r="8"/>
               <path d="M21 21l-4.35-4.35"/>
             </svg>
-            Explorar directorio
+            Directorio de barberías en CDMX
           </a>
         </div>
         <!-- Barberías Recomendadas -->
@@ -496,7 +496,7 @@ draft: false
               </svg>
               Barberías recomendadas
             </h4>
-            <a href="/ciudad-de-mexico/" class="sidebar-section-link">Ver todas</a>
+            <a href="/ciudad-de-mexico/" class="sidebar-section-link">Barberías recomendadas en CDMX</a>
           </div>
           <div class="sidebar-barbershops">
             <a href="/ciudad-de-mexico/barberia-condesa-cuauhtemoc/" class="sidebar-barbershop-card">
@@ -550,7 +550,7 @@ draft: false
               </svg>
               Artículos de interes
             </h4>
-            <a href="/blog/" class="sidebar-section-link">Ver blog</a>
+            <a href="/blog/" class="sidebar-section-link">Blog de Barberia.mx</a>
           </div>
           <div class="sidebar-articles">
             <a href="/articulos/como-encontrar-barberia-cerca-de-ti/" class="sidebar-article-card">

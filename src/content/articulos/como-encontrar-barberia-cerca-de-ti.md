@@ -217,7 +217,7 @@ draft: false
                 <circle cx="11" cy="11" r="8"/>
                 <path d="M21 21l-4.35-4.35"/>
               </svg>
-              Explorar directorio
+              Directorio de barberías en CDMX
             </a>
             <a href="https://wa.me/5215547868402?text=Hola%2C%20quiero%20registrar%20una%20barber%C3%ADa%20en%20BARBERIA.MX.%0A%0ANombre%3A%0AColonia%20y%20ciudad%3A%0ATel%C3%A9fono%20o%20WhatsApp%3A%0AServicios%20y%20precios%3A%0ASitio%20o%20redes%20sociales%3A" target="_blank" rel="noopener noreferrer" class="cta-btn cta-btn-secondary">
               Registrar mi barbería
@@ -343,7 +343,7 @@ draft: false
               <circle cx="11" cy="11" r="8"/>
               <path d="M21 21l-4.35-4.35"/>
             </svg>
-            Explorar directorio
+            Directorio de barberías en CDMX
           </a>
         </div>
         <!-- Barberías Recomendadas -->
@@ -356,7 +356,7 @@ draft: false
               </svg>
               Barberías recomendadas
             </h4>
-            <a href="/ciudad-de-mexico/" class="sidebar-section-link">Ver todas</a>
+            <a href="/ciudad-de-mexico/" class="sidebar-section-link">Barberías recomendadas en CDMX</a>
           </div>
           <div class="sidebar-barbershops">
             <a href="/ciudad-de-mexico/barberia-condesa-cuauhtemoc/" class="sidebar-barbershop-card">
@@ -410,7 +410,7 @@ draft: false
               </svg>
               Artículos de interes
             </h4>
-            <a href="/blog/" class="sidebar-section-link">Ver blog</a>
+            <a href="/blog/" class="sidebar-section-link">Blog de Barberia.mx</a>
           </div>
           <div class="sidebar-articles">
             <a href="/articulos/rutina-grooming-hombre-moderno-guia-completa/" class="sidebar-article-card">
