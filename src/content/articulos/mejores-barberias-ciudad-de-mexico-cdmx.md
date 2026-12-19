@@ -1,6 +1,6 @@
 ---
 title: "Barberías en CDMX: guía por alcaldía y colonia"
-description: "Consulta 120 fichas de barberías en las 16 alcaldías de CDMX. Compara domicilio, teléfono, servicios y horarios publicados sin rankings ni precios no verificados."
+description: "Consulta 120 fichas de barberías en las 16 alcaldías de CDMX: domicilio, teléfono, servicios y horarios publicados, sin rankings ni precios sin verificar."
 category: "Negocios"
 author: "Barberia.mx"
 updatedDate: "2026-11-23"

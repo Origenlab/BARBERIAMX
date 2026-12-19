@@ -136,3 +136,44 @@ export function localBusinessSchema(input: {
 export function serializeJsonLd(value: unknown) {
   return JSON.stringify(value).replaceAll('<', '\\u003c');
 }
+
+/**
+ * Título de ficha que cabe en el límite de 60 caracteres sin tocar el nombre
+ * del negocio, que es dato y no copy. Prueba los sufijos de más largo a más
+ * corto y se queda con el primero que quepa; si ni el nombre solo cabe, lo
+ * devuelve tal cual: truncarlo inventaría un nombre que no existe.
+ */
+const TITLE_MAX = 60;
+const TITLE_SUFFIXES = [
+  ' en CDMX: datos y horario',
+  ' en CDMX: horario',
+  ' en CDMX',
+  '',
+];
+
+export function listingTitle(name: string, max = TITLE_MAX) {
+  const suffix = TITLE_SUFFIXES.find((candidate) => name.length + candidate.length <= max);
+  return `${name}${suffix ?? ''}`;
+}
+
+/**
+ * Description de ficha dentro de 70–160 caracteres. Igual que el título: el
+ * nombre no se toca. La variante corta quita la enumeración, no el dato de
+ * verificación, que es lo que sostiene la afirmación.
+ */
+const DESCRIPTION_MAX = 160;
+
+export function listingDescription(input: {
+  name: string;
+  borough: string;
+  verifiedLabel: string;
+  max?: number;
+}) {
+  const { name, borough, verifiedLabel, max = DESCRIPTION_MAX } = input;
+  const variants = [
+    `${name} en ${borough}: consulta domicilio, teléfono, servicios y horario publicado. Datos revisados el ${verifiedLabel}.`,
+    `${name} en ${borough}: domicilio, teléfono y horario publicado. Revisado el ${verifiedLabel}.`,
+    `${name} en ${borough}: domicilio, teléfono y horario. Revisado el ${verifiedLabel}.`,
+  ];
+  return variants.find((candidate) => candidate.length <= max) ?? variants[variants.length - 1]!;
+}

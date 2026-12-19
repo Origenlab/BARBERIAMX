@@ -39,7 +39,7 @@
     "id": "buscar",
     "path": "/buscar/",
     "title": "Buscar barberías, colonias y servicios",
-    "description": "Busca barberías, colonias, servicios y artículos en Barberia.mx.",
+    "description": "Busca barberías por nombre, colonia, alcaldía o servicio en Barberia.mx y abre la ficha con domicilio, teléfono y horario publicado.",
     "canonicalPath": "/buscar/",
     "robots": "noindex, follow",
     "image": "https://barberia.mx/img/og-barberia.jpg",
